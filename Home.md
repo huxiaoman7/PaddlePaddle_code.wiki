@@ -1,5 +1,5 @@
 # Welcome to the PaddlePaddle_code wiki!
-##———— 记录在学习学习paddle和深度学习中踩到的坑
+##-- 记录在学习paddle和深度学习中踩到的坑
 ## 2017.10.26
 ------
 第一篇博文：PaddlePaddle手写数字识别
