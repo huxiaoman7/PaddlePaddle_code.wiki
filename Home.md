@@ -32,4 +32,5 @@
 - 周末两天未更新，去滑雪了，会滑初-中级道了哈哈
 - 今天看了两年前自己写的auto-encoder代码，没有main函数，没有代码风格，没有外部参数，需要改一下。
 - 训练alexnet的paddle模型和Tensorflow模型，比对一下效果。
+- 修改了一下autoencoder的代码，支持batch训练方式
 ------
