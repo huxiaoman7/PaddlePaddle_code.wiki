@@ -37,4 +37,7 @@
 ## 2017.12.05
 ------
 - 开心！上午写了支持batch读取文件的autoencoder，验证了一下效果没有问题。第一次迭代时，权重初始化，后面的batch基于前面的batch训练时，需要基于上一次训练的w和b，我的方法是训练完把w和b保存下来，cpickle.dump，下一次训练时再load pkl文件，这种方式和parameter server不是一样的吗！！把所有的参数都传到参数服务器上，其他的worker节点只需要训练数据即可。这样的话，我就可以写一个分布式的autoencoder了哈哈！等会去看看tf的分布式源码，借鉴一下~~~
+- ToDo（tomorrow）：
+-- 支持多线程batch_reader
+-- 支持多GPUbatch_reader
 ------
