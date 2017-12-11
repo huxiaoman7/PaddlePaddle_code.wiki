@@ -57,4 +57,7 @@
 ------
 ## 2017.12.11
 ------
-- 一位同行提了个问题：在用tensorflow多线程读取数据时，如果不初始化，则会一直循环输出，线程不终止，why？
+- Q:一位同行提了个问题：在用tensorflow多线程读取数据时，如果不初始化，则会一直循环输出，线程不终止，why？
+- A:[string_input_producer函数](https://www.tensorflow.org/api_docs/python/tf/train/string_input_producer) 里面有个num_epochs决定什么时候抛OutOfRange异常, 默认是cycle无限循环复制模式.
+- 我的理解是：我理解的是，在这里初始化的意义相当于一个计数器，如果不初始化就是默认的num_epochs，无限循环，初始化后启动多线程，num_epochs更新后超过一定值就会启动outofrange 就停止所有线程了
+------
